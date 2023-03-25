@@ -1,4 +1,3 @@
-# Managing tasks
 You can manage tasks by adding tasks, setting them as completed, or deleting them.
 
 ## Adding tasks
