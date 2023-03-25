@@ -1,1 +1,0 @@
-To create a new task, just type the name of the task on the input field and click on the "Add" button. The new task will appear on the task list.
